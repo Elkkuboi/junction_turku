@@ -169,7 +169,7 @@ write.csv(herkkyys, "tulokset/herkkyys.csv", row.names = FALSE)
 Pito-dashboardin demosivu (`dashboard/demo.html` repossa
 [Johottaja/if-hackathon-project](https://github.com/Johottaja/if-hackathon-project))
 lukee tämän simulaattorin tuottaman datan. Julkaistu demo käyttää siementä 35:
-https://johottaja.github.io/if-hackathon-project/
+https://johottaja.github.io/if-hackathon-project/demo.html#heatmap
 
 Demon datan voi tuottaa uudelleen eri oletuksilla tai siemenellä. Repot ovat rinnakkain
 kansiossa `~/Documents/ChatGPT`, ja komennot ajetaan v0-kansiosta.
